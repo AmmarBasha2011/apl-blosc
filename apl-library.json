@@ -1,0 +1,20 @@
+{
+  "name": "blosc",
+  "package": "blosc",
+  "version": "1.0.0",
+  "title": "مكتبة blosc — مكتبة blosc للغة APL للغة APL",
+  "description": "مكتبة blosc للغة APL. كلمات عربية للغة APL تلف حزمة blosc.",
+  "entry": "blosc_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "blosc"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "blosc"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-blosc"
+}
